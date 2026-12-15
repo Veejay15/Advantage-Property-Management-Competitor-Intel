@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-15",
+  "previousDate": "2026-12-07",
+  "diffs": [
+    {
+      "competitorId": "www-reedyandcompany-com",
+      "newUrls": [
+        {
+          "url": "https://www.reedyandcompany.com/rent-my-house-in-memphis",
+          "lastmod": "2026-12-09"
+        }
+      ],
+      "removedUrls": [],
+      "updatedUrls": [
+        {
+          "url": "https://www.reedyandcompany.com/blog/how-to-set-the-right-rental-rates-in-memphis",
+          "lastmod": "2026-12-09"
+        }
+      ]
+    }
+  ]
+}
